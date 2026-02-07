@@ -1,26 +1,35 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Earth & Sage Theme Colors */
+  --color-primary: #2F3E46;
+  /* Dark Slate Gray - Main Text */
+  --color-secondary: #FAF9F6;
+  /* Off-White/Sand - Background */
+  --color-accent: #84A98C;
+  /* Sage Green - Accent */
+  --color-muted: #6B7F82;
+  /* Muted teal-gray text */
+
+  --font-cormorant: var(--font-cormorant);
+  --font-montserrat: var(--font-montserrat);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base Styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant);
+  color: var(--color-primary);
+  font-weight: 400;
+  /* Often lighter in elegant themes */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-montserrat);
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
 }
